@@ -1,0 +1,12 @@
+{
+  "name": "TeamSeat",
+  "short_name": "TeamSeat",
+  "description": "كوّن فريق مشروعك واحجز مقعدك حسب تخصصك",
+  "lang": "ar",
+  "dir": "rtl",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#FCF2EA",
+  "theme_color": "#1B6F7D",
+  "icons": []
+}
